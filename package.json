@@ -262,7 +262,7 @@
     "webpack-cli": "^7.3.1"
   },
   "dependencies": {
-    "mermaid": "12.3.0",
+    "mermaid": "12.4.1",
     "ts-morph": "^28.0.0"
   }
 }
